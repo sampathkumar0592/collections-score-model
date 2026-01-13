@@ -1,0 +1,12 @@
+# Core data processing
+pandas==2.1.4
+numpy==1.24.3
+
+# Excel support
+openpyxl==3.1.2
+
+# Parquet support
+pyarrow==14.0.2
+
+# Progress tracking
+tqdm==4.66.1
